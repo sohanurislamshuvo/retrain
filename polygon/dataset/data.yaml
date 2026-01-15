@@ -1,7 +1,0 @@
-names:
-- building
-- road
-nc: 2
-path: dataset
-train: images/train
-val: images/train

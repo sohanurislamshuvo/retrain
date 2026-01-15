@@ -1,0 +1,12 @@
+names:
+- cabbage
+- capsicum
+- cauliflower
+- lettuce
+- pumkin
+- tomato
+- weed
+- crop
+nc: 8
+train: datasets\dataset_1\images
+val: datasets\dataset_1\images
